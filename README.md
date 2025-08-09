@@ -1,0 +1,16 @@
+## 基于ros—moveit2的6轴机械臂运动控制系统  
+
+## 📖 项目简介
+低成本复刻著名博主稚辉君的开源项目dummy机械臂，主要参考机械臂的模型，自行选购电机减速器等硬件、设计了一块以STM32F103RCT6为核心的下位机主控板，使用CAN
+通信对机械臂关节电机进行梯形加减速控制。上位机使用moveit2的OMPL控制算法对机械臂关节进行轨迹规划串口传输到下位机。
+
+## 🎬 演示视频
+
+[![点击播放视频](https://private-user-images.githubusercontent.com/137772411/476064219-3601f501-239f-456b-8436-82004792d260.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTQ2NjQzNzUsIm5iZiI6MTc1NDY2NDA3NSwicGF0aCI6Ii8xMzc3NzI0MTEvNDc2MDY0MjE5LTM2MDFmNTAxLTIzOWYtNDU2Yi04NDM2LTgyMDA0NzkyZDI2MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwODA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDgwOFQxNDQxMTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yZDlmMTNhZjk4NzAyODRlZjg1NGJlOTczZTk1ZGJjMWYzMGVhYTdkZGFlMTgwNmVjZDk1YTAyNzRjYmZkNDExJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1MM9KtSueHwz-0Hc3eRNGA1MH6LPJs9bjlS_4-Ua0RE)](https://www.bilibili.com/video/BV1P4GmzWE8L/?vd_source=73dc01fbacc338ce75b6492a40b86058 "点击跳转到B站播放")
+
+
+部分功能参考了 
+- https://gitee.com/mirrors/Dummy-Robot.git
+- https://gitee.com/switchpi/dummy.git
+复刻著名博主稚辉君的开源项目dummy机械臂
+项目中的实现，感谢原作者的贡献。
